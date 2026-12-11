@@ -12,6 +12,9 @@
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:marcelovitorls@gmail.com)
 ![Localização](https://img.shields.io/badge/Santo_Andr%C3%A9%2C_SP-Brasil-1f2937?style=flat-square&logo=googlemaps&logoColor=white)
 ![Status](https://img.shields.io/badge/Aberto_a_oportunidades-22c55e?style=flat-square)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-marcelo--portfolio--site-a3e635?style=flat-square&logo=googlechrome&logoColor=black)](https://marcelo-portfolio-site.pages.dev/)
+
+<i>Dados com personalidade.</i>
 
 </div>
 
@@ -52,36 +55,40 @@ marcelo = {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/marcelovitorls-rgb/ai-data-analyst-agent">🤖 AI Data Analyst Agent</a></h4>
-      Agente de <b>Text-to-SQL</b> que responde perguntas de negócio em linguagem natural.<br/><br/>
+      <h4><a href="https://github.com/marcelovitorls-rgb/olist-estudo-de-caso">🛍️ Olist: reativação e atrasos</a></h4>
+      Segmentação <b>RFM</b> de 93 mil clientes e o efeito do atraso na nota: de 4,29 para 1,94 estrelas.<br/><br/>
+      <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/IA_Generativa-8A2BE2?style=flat-square" />
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/marcelovitorls-rgb/powerbi-b2b-sales-dashboard">📊 Dashboard Executivo B2B</a></h4>
-      Modelagem <b>Star Schema</b>, SQL e <b>DAX avançado</b> para vendas B2B.<br/><br/>
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <img src="https://img.shields.io/badge/DAX-1f2937?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/marcelovitorls-rgb/pokemon-analytics-databricks">⚡ Pokédex Analytics</a></h4>
-      Pipeline de <b>engenharia de dados com PySpark</b> no Databricks.<br/><br/>
-      <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
-      <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/marcelovitorls-rgb/ecommerce-revenue-analysis">🛒 Análise de Receita de E-commerce</a></h4>
-      Análise de receita ponta a ponta: exploração, métricas e insights.<br/><br/>
+      <h4><a href="https://github.com/marcelovitorls-rgb/ecommerce-revenue-analysis">🛒 Onde a receita do e-commerce escapa</a></h4>
+      ETL auditado sobre 99 mil pedidos reais: queda de junho explicada por categoria, vendedor-chave que parou e cancelamentos com voucher. · <a href="https://marcelovitorls-rgb.github.io/ecommerce-revenue-analysis/">▶ painel</a><br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/marcelovitorls-rgb/prompt-engineering-lab">🧪 Prompt Engineering Lab</a></h4>
-      Laboratório de <b>Few-Shot, Chain-of-Thought e Guardrails</b>.<br/><br/>
+      <h4><a href="https://github.com/marcelovitorls-rgb/powerbi-b2b-sales-dashboard">📊 Dashboard Comercial B2B</a></h4>
+      Modelo <b>Star Schema</b>, SQL e DAX sobre 8.800 oportunidades de CRM: por que a receita caiu e quanto do pipeline é real. · <a href="https://marcelovitorls-rgb.github.io/powerbi-b2b-sales-dashboard/">▶ painel</a><br/><br/>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+      <img src="https://img.shields.io/badge/DAX-1f2937?style=flat-square" />
+      <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/marcelovitorls-rgb/corpbrain-ai">🧠 CorpBrain AI</a></h4>
+      Plataforma de conhecimento corporativo: chat com IA sobre documentos da empresa, com categorias, permissões e métricas de uso.<br/><br/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/IA_Generativa-8A2BE2?style=flat-square" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/marcelovitorls-rgb/ai-data-analyst-agent">🤖 AI Data Analyst Agent</a></h4>
+      Agente de <b>Text-to-SQL</b> que responde perguntas de negócio em linguagem natural, com consultas somente leitura.<br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" />
     </td>
@@ -93,6 +100,8 @@ marcelo = {
     </td>
   </tr>
 </table>
+
+<sub>Mais projetos: <a href="https://github.com/marcelovitorls-rgb/pokemon-analytics-databricks">Pokédex Analytics (PySpark e Databricks)</a> · <a href="https://github.com/marcelovitorls-rgb/prompt-engineering-lab">Prompt Engineering Lab</a> · <a href="https://github.com/marcelovitorls-rgb/miniguia-estudos-notebooklm">Miniguia de agentes e RAG com n8n</a></sub>
 
 <br/>
 
