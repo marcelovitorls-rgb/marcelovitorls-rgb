@@ -27,7 +27,7 @@ Trabalho na interseção entre **engenharia de dados, BI e automação com IA**.
 
 <br/><br/>
 
-### Stack
+### Skills
 
 <img src="assets/stack.svg" width="100%" alt="Dados e engenharia: SQL, PySpark, Databricks, Delta Lake, Oracle. Análise e BI: Power BI, DAX, Python, pandas, Streamlit. Automação e IA: agentes de IA, RAG, n8n, Power Automate, Logic Apps." />
 

@@ -193,7 +193,7 @@ if __name__ == "__main__":
     # 1ª passada registra os caracteres usados; 2ª gera com as fontes reduzidas
     itens = [("banner.svg", banner, None, "Marcelo Vitor · Analista Sênior de Inteligência de Mercado")]
     itens += [(f"cards/{p[0]}.svg", card, p, p[3]) for p in PROJETOS]
-    itens += [("stack.svg", stack, None, "Stack de tecnologias")]
+    itens += [("stack.svg", stack, None, "Skills")]
     itens += [(f"botoes/{b[0]}.svg", botao, b, b[1]) for b in BOTOES]
     for nome, f, arg, _ in itens:
         f(arg) if arg else f()
